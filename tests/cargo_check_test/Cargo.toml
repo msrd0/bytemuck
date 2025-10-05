@@ -1,0 +1,15 @@
+[workspace]
+members = ["."]
+
+[package]
+name = "bytemuck_cargo_check_test"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[lib]
+path = "lib.rs"
+
+[dependencies.bytemuck]
+path = "../.."
+features = ["must_cast_extra"]
